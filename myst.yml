@@ -3,10 +3,10 @@ project:
   title: Machine Models — From Bits to Bytes
   subtitle: An interactive guide to number systems and digital arithmetic
   authors:
-    - name: Your Name
-      email: you@example.com
+    - name: Lamia Islam
+      email: lamiaislam75@gmail.com
   keywords: [number systems, binary, hexadecimal, decimal, digital arithmetic, machine models]
-  github: https://github.com/yourusername/machine-models-book
+  github: https://github.com/lam1aa/MachineModelDemo
   license: CC-BY-4.0
   open_access: true
   banner: chapters/banner.jpg
@@ -14,40 +14,19 @@ project:
   abbreviations:
     JB: Jupyter Book
 
-  # ── Launch buttons ──────────────────────────────────────────────
-  launch_buttons:
-    jupyterlite: true          # Instant in-browser execution (recommended)
-    binderhub_url: https://mybinder.org   # Binder fallback
-    thebe: true                # Connects to any JupyterHub
+  # ── JupyterLite: runs Python instantly in the browser ───────────
+  jupyter:
+    lite: true
 
-  # ── Binder environment (used when Binder button clicked) ────────
-  binder:
-    url: https://mybinder.org
-    repo: yourusername/machine-models-book
-    ref: main
-
-  # ── Thebe / JupyterHub (customize to your own hub) ──────────────
-  thebe:
-    binder:
-      url: https://mybinder.org
-      repo: yourusername/machine-models-book
-      ref: main
-    # Uncomment below to use your own JupyterHub instead of Binder:
-    # server:
-    #   url: https://your-jupyterhub.example.com
-    #   token: ""
-
-  # ── Table of contents ───────────────────────────────────────────
   toc:
-    - file: chapters/landing
-    - file: chapters/intro
+    - file: chapters/landing.md
+    - file: chapters/intro.md
     - title: Number Systems
       children:
-        - file: chapters/ch01_number_systems_myst
-        - file: chapters/ch01_number_systems_notebook
+        - file: chapters/ch01_number_systems_myst.md
+        - file: chapters/ch01_number_systems_notebook.ipynb
 
 site:
   template: book-theme
   options:
-    #favicon: _static/favicon.ico
     logo_text: Machine Models
