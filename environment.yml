@@ -1,0 +1,10 @@
+name: machine-models
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.11
+  - ipywidgets>=8.0
+  - jupyterlab>=4.0
+  - pip:
+    - jupyter-book>=2.0.0

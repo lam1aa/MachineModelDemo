@@ -1,0 +1,53 @@
+version: 1
+project:
+  title: Machine Models — From Bits to Bytes
+  subtitle: An interactive guide to number systems and digital arithmetic
+  authors:
+    - name: Your Name
+      email: you@example.com
+  keywords: [number systems, binary, hexadecimal, decimal, digital arithmetic, machine models]
+  github: https://github.com/yourusername/machine-models-book
+  license: CC-BY-4.0
+  open_access: true
+  banner: chapters/banner.jpg
+  thumbnail: chapters/banner.jpg
+  abbreviations:
+    JB: Jupyter Book
+
+  # ── Launch buttons ──────────────────────────────────────────────
+  launch_buttons:
+    jupyterlite: true          # Instant in-browser execution (recommended)
+    binderhub_url: https://mybinder.org   # Binder fallback
+    thebe: true                # Connects to any JupyterHub
+
+  # ── Binder environment (used when Binder button clicked) ────────
+  binder:
+    url: https://mybinder.org
+    repo: yourusername/machine-models-book
+    ref: main
+
+  # ── Thebe / JupyterHub (customize to your own hub) ──────────────
+  thebe:
+    binder:
+      url: https://mybinder.org
+      repo: yourusername/machine-models-book
+      ref: main
+    # Uncomment below to use your own JupyterHub instead of Binder:
+    # server:
+    #   url: https://your-jupyterhub.example.com
+    #   token: ""
+
+  # ── Table of contents ───────────────────────────────────────────
+  toc:
+    - file: chapters/landing
+    - file: chapters/intro
+    - title: Number Systems
+      children:
+        - file: chapters/ch01_number_systems_myst
+        - file: chapters/ch01_number_systems_notebook
+
+site:
+  template: book-theme
+  options:
+    #favicon: _static/favicon.ico
+    logo_text: Machine Models
